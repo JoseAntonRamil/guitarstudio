@@ -1,0 +1,315 @@
+import { ProgressionData } from '../types';
+
+export const PROGRESSIONS_DATA: ProgressionData[] = [
+  // 1. Pop & Rock Anthems
+  {
+    id: 'pop-classic-4-chords',
+    title: 'The 4-Chord Pop Anthem (I - V - vi - IV)',
+    genre: 'Pop / Rock',
+    difficulty: 'Beginner',
+    bpm: 85,
+    timeSignature: '4/4',
+    strumPatternName: 'The Island Strum (D - D - U - U - D - U)',
+    strumPattern: ['D', '.', 'D', 'U', '.', 'U', 'D', 'U'],
+    chords: [
+      { chordId: 'c-major', beats: 4 },
+      { chordId: 'g-major', beats: 4 },
+      { chordId: 'a-minor', beats: 4 },
+      { chordId: 'f-maj7', beats: 4 },
+    ],
+    description: 'The most famous chord loop in modern music. Over 50 mega-hit songs use this exact sequence.',
+    famousSongs: ['Let It Be', 'Don\'t Stop Believin\'', 'With or Without You', 'Someone Like You', 'I\'m Yours']
+  },
+  {
+    id: 'folk-campfire-acoustic',
+    title: 'Acoustic Campfire Classic (G - D - Em - C)',
+    genre: 'Folk / Acoustic',
+    difficulty: 'Beginner',
+    bpm: 90,
+    timeSignature: '4/4',
+    strumPatternName: 'Standard 4-Beat Acoustic Driving Strum',
+    strumPattern: ['D', '.', 'D', 'U', 'D', '.', 'D', 'U'],
+    chords: [
+      { chordId: 'g-major', beats: 4 },
+      { chordId: 'd-major', beats: 4 },
+      { chordId: 'e-minor', beats: 4 },
+      { chordId: 'c-add9', beats: 4 },
+    ],
+    description: 'The golden acoustic loop. Keep fingers 3 & 4 anchored on the 3rd fret throughout for ultra-smooth buttery switches.',
+    famousSongs: ['Brown Eyed Girl', 'Time of Your Life (Good Riddance)', 'Take Me Home, Country Roads', 'Perfect']
+  },
+  {
+    id: '50s-doo-wop',
+    title: '50s Doo-Wop & Soul (I - vi - IV - V)',
+    genre: 'Oldies / R&B',
+    difficulty: 'Beginner',
+    bpm: 78,
+    timeSignature: '4/4',
+    strumPatternName: 'Muted Slap Strum (D - x - D - U)',
+    strumPattern: ['D', '.', 'x', '.', 'D', 'U', 'x', '.'],
+    chords: [
+      { chordId: 'c-major', beats: 4 },
+      { chordId: 'a-minor', beats: 4 },
+      { chordId: 'f-maj7', beats: 4 },
+      { chordId: 'g-major', beats: 4 },
+    ],
+    description: 'Timeless sweet nostalgic loop used in classic vintage balladeering, doo-wop, and early Motown.',
+    famousSongs: ['Stand By Me', 'Earth Angel', 'Every Breath You Take', 'Unchained Melody', 'Beautiful Girls']
+  },
+
+  // 2. Blues & Rock
+  {
+    id: '12-bar-blues-e',
+    title: '12-Bar Blues in E (E7 - A7 - B7)',
+    genre: 'Blues / Rock',
+    difficulty: 'Intermediate',
+    bpm: 95,
+    timeSignature: '4/4',
+    strumPatternName: 'Shuffle Swing Groove',
+    strumPattern: ['D', '.', 'D', 'U', 'D', '.', 'D', 'U'],
+    chords: [
+      { chordId: 'e7', beats: 4 },
+      { chordId: 'e7', beats: 4 },
+      { chordId: 'e7', beats: 4 },
+      { chordId: 'e7', beats: 4 },
+      { chordId: 'a7', beats: 4 },
+      { chordId: 'a7', beats: 4 },
+      { chordId: 'e7', beats: 4 },
+      { chordId: 'e7', beats: 4 },
+      { chordId: 'b7', beats: 4 },
+      { chordId: 'a7', beats: 4 },
+      { chordId: 'e7', beats: 4 },
+      { chordId: 'b7', beats: 4 },
+    ],
+    description: 'The quintessential 12-bar blues format that birthed rock and roll. Master dominant 7th voicings and shuffle feel.',
+    famousSongs: ['Johnny B. Goode', 'Cross Road Blues', 'Sweet Home Chicago', 'Hound Dog', 'Pride and Joy']
+  },
+  {
+    id: 'minor-blues-am',
+    title: 'Slow Minor Blues (Am - Dm - E7)',
+    genre: 'Blues',
+    difficulty: 'Intermediate',
+    bpm: 68,
+    timeSignature: '4/4',
+    strumPatternName: 'Slow 12/8 Triplets Feel',
+    strumPattern: ['D', '.', 'D', '.', 'D', 'U', 'D', 'U'],
+    chords: [
+      { chordId: 'a-minor', beats: 4 },
+      { chordId: 'd-minor', beats: 4 },
+      { chordId: 'a-minor', beats: 4 },
+      { chordId: 'e7', beats: 4 },
+      { chordId: 'd-minor', beats: 4 },
+      { chordId: 'a-minor', beats: 4 },
+      { chordId: 'e7', beats: 4 },
+    ],
+    description: 'Deep, weeping minor blues harmony. Perfect playground for minor pentatonic and blues scale soloing.',
+    famousSongs: ['The Thrill Is Gone', 'Since I\'ve Been Loving You', 'Black Magic Woman']
+  },
+  {
+    id: 'classic-rock-riff-drive',
+    title: 'Classic Hard Rock Power Drive (E5 - D5 - A5 - C5)',
+    genre: 'Rock / Metal',
+    difficulty: 'Beginner',
+    bpm: 118,
+    timeSignature: '4/4',
+    strumPatternName: 'Heavy Driving Downstrokes & Palm Mutes',
+    strumPattern: ['D', 'D', 'D', 'D', 'D', 'D', 'D', 'D'],
+    chords: [
+      { chordId: 'e5', beats: 4 },
+      { chordId: 'd5', beats: 4 },
+      { chordId: 'a5', beats: 4 },
+      { chordId: 'c5', beats: 4 },
+    ],
+    description: 'Crisp, punchy, unmuted power chords with overdrive energy. Essential rock rhythm foundation.',
+    famousSongs: ['Highway to Hell', 'Smells Like Teen Spirit', 'You Really Got Me', 'Iron Man']
+  },
+
+  // 3. Jazz & Neo-Soul
+  {
+    id: 'jazz-ii-v-i-c',
+    title: 'Classic Jazz Standard (ii - V - I - VI: Dm7 - G7 - Cmaj7 - A7)',
+    genre: 'Jazz / Swing',
+    difficulty: 'Intermediate',
+    bpm: 110,
+    timeSignature: '4/4',
+    strumPatternName: 'Freddie Green 4-to-the-bar Swing Strum',
+    strumPattern: ['D', '.', 'D', '.', 'D', '.', 'D', '.'],
+    chords: [
+      { chordId: 'd-minor7', beats: 4 },
+      { chordId: 'g7', beats: 4 },
+      { chordId: 'c-maj7', beats: 4 },
+      { chordId: 'a7', beats: 4 },
+    ],
+    description: 'The golden formula of American jazz standards. Smooth voice leading through 7ths and major 7ths.',
+    famousSongs: ['Autumn Leaves', 'Fly Me to the Moon', 'Take the "A" Train', 'All the Things You Are']
+  },
+  {
+    id: 'neo-soul-lush-groove',
+    title: 'Lush Neo-Soul & R&B (Em7 - A7 - Dmaj7 - Bm7)',
+    genre: 'Neo-Soul / R&B',
+    difficulty: 'Intermediate',
+    bpm: 82,
+    timeSignature: '4/4',
+    strumPatternName: 'Syncopated Fingerstyle Chill Groove',
+    strumPattern: ['D', '.', 'x', 'U', '.', 'D', 'x', 'U'],
+    chords: [
+      { chordId: 'e-minor7', beats: 4 },
+      { chordId: 'a7', beats: 4 },
+      { chordId: 'd-maj7', beats: 4 },
+      { chordId: 'b-minor7', beats: 4 },
+    ],
+    description: 'Buttery, smooth neo-soul chords with warm seventh extensions and rhythmic finger snaps.',
+    famousSongs: ['Daniel Caesar - Best Part', 'D\'Angelo - Untitled', 'Erykah Badu - On & On', 'Tom Misch grooves']
+  },
+  {
+    id: 'bossa-nova-latin-jazz',
+    title: 'Bossa Nova Sunset (Am7 - D7 - Gmaj7 - Cmaj7)',
+    genre: 'Bossa Nova / Latin',
+    difficulty: 'Intermediate',
+    bpm: 120,
+    timeSignature: '4/4',
+    strumPatternName: 'Brazilian Bossa Nova Syncopated Thumb-Finger Pattern',
+    strumPattern: ['D', '.', 'U', '.', 'D', 'U', '.', 'U'],
+    chords: [
+      { chordId: 'a-minor7', beats: 4 },
+      { chordId: 'd7', beats: 4 },
+      { chordId: 'g-maj7', beats: 4 },
+      { chordId: 'c-maj7', beats: 4 },
+    ],
+    description: 'Gentle, romantic Rio de Janeiro rhythm. Combines jazzy 7th harmony with smooth syncopated pulse.',
+    famousSongs: ['The Girl from Ipanema', 'Corcovado (Quiet Nights)', 'Wave', 'Desafinado']
+  },
+
+  // 4. Classical, Flamenco & Modal
+  {
+    id: 'spanish-flamenco-andalusian',
+    title: 'Andalusian Flamenco Descent (Am - G - F - E)',
+    genre: 'Spanish / Classical / Rock',
+    difficulty: 'Intermediate',
+    bpm: 100,
+    timeSignature: '4/4',
+    strumPatternName: 'Flamenco Rasgueado / Downstroke Cadence',
+    strumPattern: ['D', 'D', 'D', 'U', 'D', 'D', 'D', 'U'],
+    chords: [
+      { chordId: 'a-minor', beats: 4 },
+      { chordId: 'g-major', beats: 4 },
+      { chordId: 'f-major', beats: 4 },
+      { chordId: 'e-major', beats: 4 },
+    ],
+    description: 'Iconic descending flamenco cadence (i - VII - VI - V) delivering instant Spanish and Mediterranean drama.',
+    famousSongs: ['Sultans of Swing (Outro)', 'Good Vibrations', 'Stray Cat Strut', 'Walk Don\'t Run', 'Hava Nagila']
+  },
+  {
+    id: 'pachelbel-canon-cycle',
+    title: 'Pachelbel Canon Harmonic Cycle (D - A - Bm - F#m - G - D - G - A)',
+    genre: 'Classical / Ballad',
+    difficulty: 'Intermediate',
+    bpm: 76,
+    timeSignature: '4/4',
+    strumPatternName: 'Flowing Classical Arpeggios',
+    strumPattern: ['D', '.', 'D', 'U', 'D', '.', 'D', 'U'],
+    chords: [
+      { chordId: 'd-major', beats: 4 },
+      { chordId: 'a-major', beats: 4 },
+      { chordId: 'b-minor', beats: 4 },
+      { chordId: 'f-sharp-minor', beats: 4 },
+      { chordId: 'g-major', beats: 4 },
+      { chordId: 'd-major', beats: 4 },
+      { chordId: 'g-major', beats: 4 },
+      { chordId: 'a-major', beats: 4 },
+    ],
+    description: 'The legendary 17th-century progression adapted into dozens of modern rock ballads and pop hymns.',
+    famousSongs: ['Canon in D', 'Memories (Maroon 5)', 'Basket Case (Green Day)', 'Cryin\' (Aerosmith)', 'Graduation']
+  },
+  {
+    id: 'dorian-funk-groove',
+    title: 'Dorian Funk Vamp (Am7 - D7)',
+    genre: 'Funk / Santana Rock',
+    difficulty: 'Intermediate',
+    bpm: 104,
+    timeSignature: '4/4',
+    strumPatternName: 'Funky 16th Scratch & Accent Groove',
+    strumPattern: ['D', 'x', 'U', 'x', 'D', 'U', 'x', 'U'],
+    chords: [
+      { chordId: 'a-minor7', beats: 4 },
+      { chordId: 'd7', beats: 4 },
+      { chordId: 'a-minor7', beats: 4 },
+      { chordId: 'd7', beats: 4 },
+    ],
+    description: 'Two-chord modal groove in A Dorian. Ideal for endless guitar improvisations with Santana / Pink Floyd vibes.',
+    famousSongs: ['Oye Como Va', 'Evil Ways', 'Breathe (Pink Floyd)', 'Light My Fire']
+  },
+
+  // 5. Indie, Alternative & Folk
+  {
+    id: 'indie-wonder-loop',
+    title: 'Oasis 90s Anthem (Em7 - G - Dsus4 - A7sus4)',
+    genre: 'Alternative / Britpop',
+    difficulty: 'Beginner',
+    bpm: 86,
+    timeSignature: '4/4',
+    strumPatternName: 'Driving 16th-Feel Acoustic Syncopation',
+    strumPattern: ['D', 'D', 'D', 'U', '.', 'U', 'D', 'U'],
+    chords: [
+      { chordId: 'e-minor7', beats: 4 },
+      { chordId: 'g-major', beats: 4 },
+      { chordId: 'd-sus4', beats: 4 },
+      { chordId: 'a-sus4', beats: 4 },
+    ],
+    description: 'Keep fingers 3 and 4 permanently glued to fret 3 of strings 1 & 2 while fingers 1 and 2 dance across bass roots.',
+    famousSongs: ['Wonderwall', 'Boulevard of Broken Dreams', 'Photograph', 'Wish You Were Here']
+  },
+  {
+    id: 'sweet-southern-groove',
+    title: 'Southern Country Rock (D - Cadd9 - G)',
+    genre: 'Classic Rock / Country',
+    difficulty: 'Beginner',
+    bpm: 98,
+    timeSignature: '4/4',
+    strumPatternName: 'Country Down-Down-Up Groove',
+    strumPattern: ['D', '.', 'D', 'U', 'D', '.', 'D', 'U'],
+    chords: [
+      { chordId: 'd-major', beats: 4 },
+      { chordId: 'c-add9', beats: 4 },
+      { chordId: 'g-major', beats: 8 },
+    ],
+    description: 'The foundation of southern blues rock. A two-bar resolution on G gives a relaxed swinging groove.',
+    famousSongs: ['Sweet Home Alabama', 'Free Fallin\'', 'Knockin\' on Heaven\'s Door', 'Simple Man']
+  },
+  {
+    id: 'moody-ballad-am',
+    title: 'Moody Dramatic Ballad (Am - Fmaj7 - C - G)',
+    genre: 'Indie / Ballad',
+    difficulty: 'Beginner',
+    bpm: 72,
+    timeSignature: '4/4',
+    strumPatternName: 'Gentle Fingerstyle Arpeggio Flow',
+    strumPattern: ['D', '.', 'D', '.', 'D', 'U', 'D', 'U'],
+    chords: [
+      { chordId: 'a-minor', beats: 4 },
+      { chordId: 'f-maj7', beats: 4 },
+      { chordId: 'c-major', beats: 4 },
+      { chordId: 'g-major', beats: 4 },
+    ],
+    description: 'Somber, dramatic, and emotionally moving. Every chord change feels deeply cinematic.',
+    famousSongs: ['Mad World', 'Hurt', 'House of the Rising Sun (variation)', 'Zombie', 'Believer']
+  },
+  {
+    id: 'reggae-one-drop',
+    title: 'Reggae One-Drop Sunshine (G - C - D - C)',
+    genre: 'Reggae / Island',
+    difficulty: 'Beginner',
+    bpm: 76,
+    timeSignature: '4/4',
+    strumPatternName: 'Offbeat Reggae Skank (x - D - x - D)',
+    strumPattern: ['.', 'D', '.', 'D', '.', 'D', '.', 'D'],
+    chords: [
+      { chordId: 'g-major', beats: 4 },
+      { chordId: 'c-major', beats: 4 },
+      { chordId: 'd-major', beats: 4 },
+      { chordId: 'c-major', beats: 4 },
+    ],
+    description: 'Upbeat skank strumming on the offbeats ("and" of each beat). Uplifting Jamaican vibe.',
+    famousSongs: ['Three Little Birds', 'Stir It Up', 'One Love', 'No Woman No Cry']
+  }
+];
